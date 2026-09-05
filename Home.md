@@ -11,3 +11,4 @@ Source and sink: Son puntos teóricos de donde emerge o hacia donde desaparece e
 
 Airfoil Camber: Una línea que va por todo el centro del perfil, exactamente a la mitad de distancia entre la superficie superior (extradós) y la inferior (intradós).
 
+Nature of vortices: As we cross the velocity sheet (𝑦 → 0) the velocity 𝑣 is continuous but 𝑢 is discontinuous
