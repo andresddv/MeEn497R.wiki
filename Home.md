@@ -15,3 +15,5 @@ Nature of vortices: As we cross the velocity sheet (𝑦 → 0) the velocity �
 
 Reynolds number: Can be seen as Inertia/Viscosity. Think about what dominates. If you're flying at low speeds viscosity will dominate as air flows around the airfoil. The viscosity will keep the fluid together causing a laminar flow.
 If you're flying at high speeds like a commercial aiplane for example, the flow will have a lot of inertia (mass times velocity) and viscosity won't keep the flow together or laminar, instead it will be chaotic.
+
+Flow tangency: No flow going into the shape. 
